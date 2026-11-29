@@ -20,6 +20,57 @@ button,.field{font-family:'EB Garamond',Georgia,serif;font-size:16px}
 .roster-actions button:hover{filter:brightness(1.18)}
 .roster-dialog{max-width:620px}
 @media(max-width:620px){.roster-actions{grid-template-columns:1fr}.toolbar #manageRoster{width:100%}}
+
+/* v9: Android toolbar layout */
+@media (max-width: 620px) {
+  .shell { padding: 10px; }
+  .toolbar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    align-items: stretch;
+  }
+  .toolbar > * {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+  }
+  .toolbar #rosterSelect,
+  .toolbar #characterSelect {
+    display: block;
+    min-width: 0;
+    width: 100%;
+    padding: 9px 26px 9px 9px;
+    font-size: 14px;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .toolbar #manageRoster,
+  .toolbar #search {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+  .toolbar #manageRoster,
+  .toolbar #exportProgress,
+  .toolbar #resetChar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 8px 7px;
+    font-size: 14px;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .toolbar #search { min-height: 44px; font-size: 14px; }
+}
+
 </style>
 <meta name="theme-color" content="#171713">
 <meta name="description" content="Tamriel Collection Ledger: track ESO collectibles by roster and character.">

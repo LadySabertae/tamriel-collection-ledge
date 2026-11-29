@@ -20,3 +20,6 @@ Progress is stored locally per roster and character in this browser. Removed ros
 
 PWA INSTALLATION
 Serve over HTTPS. On Android, open the published GitHub Pages address in Chrome and choose Install app or Add to Home screen. Offline availability begins after the app shell has been cached once.
+
+
+Version 9 mobile layout update: the roster selector, character selector, management button, search field, export button, and reset button use a responsive two-column Android toolbar layout. Selector labels are kept visible with ellipsis when long; action buttons wrap their labels instead of clipping.

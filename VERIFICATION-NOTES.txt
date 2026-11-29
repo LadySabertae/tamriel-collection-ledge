@@ -31,3 +31,6 @@ V8 PATCH — CHARACTER REMOVAL
 - The character does not need to be selected in the character dropdown before removal.
 - If the removed character was selected, the first remaining character becomes selected; otherwise the current selection is preserved.
 - If the typed name is not found, the manager displays an explanatory message and keeps the form open.
+
+
+Version 9 UI correction: added Android-width toolbar grid so both dropdowns, Manage Rosters & Characters, Search, Export Progress, and Reset Character remain readable and fit the phone screen. Service-worker cache version incremented to force the updated interface to install.
