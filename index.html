@@ -36,7 +36,7 @@ button,.field{font-family:'EB Garamond',Georgia,serif;font-size:16px}
    <div class="detail-grid roster-actions">
     <button type="button" id="addRosterBtn" class="primary">＋ Add roster</button>
     <button type="button" id="addCharacterBtn" class="primary">＋ Add character to selected roster</button>
-    <button type="button" id="removeCharacterBtn">Remove selected character</button>
+    <button type="button" id="removeCharacterBtn">Remove character from selected roster</button>
     <button type="button" id="removeRosterBtn">Remove selected roster</button>
    </div>
    <div class="roster-inline-form" id="rosterInlineForm" hidden>
@@ -74,13 +74,13 @@ function openRosterManager(){
  renderArchivedEntries();$('rosterModal').classList.add('show');
 }
 function closeRosterManager(){$('rosterModal').classList.remove('show');hideRosterForm()}
-function showRosterForm(mode){rosterFormMode=mode;$('rosterInlineForm').hidden=false;$('rosterFormName').value='';$('rosterFormLabel').textContent=mode==='roster'?'New roster name':mode==='character'?'New character name':'Confirm removal by typing the name';$('rosterFormName').placeholder=mode==='roster'?'Example: TT EU':mode==='character'?'Character name':'Type the exact name';$('rosterFormSave').textContent=mode==='removeCharacter'?'Remove character':mode==='removeRoster'?'Remove roster':'Save';$('rosterFormName').focus();}
+function showRosterForm(mode){rosterFormMode=mode;$('rosterInlineForm').hidden=false;$('rosterFormName').value='';$('rosterFormLabel').textContent=mode==='roster'?'New roster name':mode==='character'?'New character name':mode==='removeCharacter'?'Character name to remove':mode==='removeRoster'?'Roster name to remove':'First character name';$('rosterFormName').placeholder=mode==='roster'?'Example: TT EU':mode==='character'||mode==='firstCharacter'?'Character name':mode==='removeCharacter'?'Type a character in the selected roster':'Type the selected roster name';$('rosterFormSave').textContent=mode==='removeCharacter'?'Remove character':mode==='removeRoster'?'Remove roster':'Save';$('rosterFormName').focus();}
 function hideRosterForm(){if(rosterFormMode==='firstCharacter'&&DATA.rosters[roster]&&!DATA.rosters[roster].length){delete DATA.rosters[roster];persistRosters();roster=Object.keys(DATA.rosters)[0];character=DATA.rosters[roster][0];renderRoster();load();render();}rosterFormMode=null;$('rosterInlineForm').hidden=true;$('rosterFormName').value=''}
 function submitRosterForm(){const name=$('rosterFormName').value.trim();if(!name)return;
  if(rosterFormMode==='roster'){if(Object.keys(DATA.rosters).some(x=>x.toLowerCase()===name.toLowerCase())){alert('A roster with that name already exists.');return;}DATA.rosters[name]=[];persistRosters();roster=name;character='';hideRosterForm();showRosterForm('firstCharacter');return;}
  if(rosterFormMode==='firstCharacter'){DATA.rosters[roster]=[name];persistRosters();character=name;load();renderRoster();render();hideRosterForm();openRosterManager();return;}
  if(rosterFormMode==='character'){if(DATA.rosters[roster].some(x=>x.toLowerCase()===name.toLowerCase())){alert('That character is already in this roster.');return;}DATA.rosters[roster].push(name);persistRosters();character=name;load();renderRoster();render();hideRosterForm();openRosterManager();return;}
- if(rosterFormMode==='removeCharacter'){if(name!==character){alert('Type the exact selected character name to confirm.');return;}if(DATA.rosters[roster].length<=1){alert('A roster must contain at least one character.');return;}archiveCharacter(roster,character);DATA.rosters[roster]=DATA.rosters[roster].filter(x=>x!==character);character=DATA.rosters[roster][0];persistRosters();load();renderRoster();render();hideRosterForm();openRosterManager();return;}
+ if(rosterFormMode==='removeCharacter'){const match=DATA.rosters[roster].find(c=>c.toLowerCase()===name.toLowerCase());if(!match){$('rosterManagerStatus').textContent='No character named “'+name+'” exists in '+roster+'. Check the name and try again.';return;}if(DATA.rosters[roster].length<=1){alert('A roster must contain at least one character.');return;}archiveCharacter(roster,match);DATA.rosters[roster]=DATA.rosters[roster].filter(x=>x!==match);if(character===match)character=DATA.rosters[roster][0];persistRosters();load();renderRoster();render();hideRosterForm();openRosterManager();return;}
  if(rosterFormMode==='removeRoster'){if(name!==roster){alert('Type the exact selected roster name to confirm.');return;}if(Object.keys(DATA.rosters).length<=1){alert('At least one roster must remain.');return;}archiveRoster(roster);delete DATA.rosters[roster];persistRosters();roster=Object.keys(DATA.rosters)[0];character=DATA.rosters[roster][0];load();renderRoster();render();hideRosterForm();openRosterManager();}
 }
 function addRoster(){showRosterForm('roster')}

@@ -24,3 +24,10 @@ V7 CONSOLIDATION REVIEW
 - Some location descriptions are precise written landmarks; others transparently direct the user to a numbered map because the cited guide does not provide a more exact textual landmark.
 - Character and roster removal now archives the relevant saved progress. The archive list supports restoration, and exports include archived progress.
 - No claim is made that every location has been independently tested in-game. Source-linked research notes and per-item verification labels remain the authority for the scope of each entry.
+
+
+V8 PATCH — CHARACTER REMOVAL
+- Remove Character now searches the selected roster for the exact typed name (case-insensitive), rather than comparing only against the currently selected character.
+- The character does not need to be selected in the character dropdown before removal.
+- If the removed character was selected, the first remaining character becomes selected; otherwise the current selection is preserved.
+- If the typed name is not found, the manager displays an explanatory message and keeps the form open.

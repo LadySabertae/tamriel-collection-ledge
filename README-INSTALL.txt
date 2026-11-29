@@ -1,11 +1,11 @@
-TAMRIEL COLLECTION LEDGER · CONSOLIDATED DEVELOPMENT BUILD v7
+TAMRIEL COLLECTION LEDGER · CONSOLIDATED DEVELOPMENT BUILD v8
 
 This installable Progressive Web App is designed for GitHub Pages and Android Chrome.
 
 CONTENTS
 - index.html: application, collection dataset, item details, roster manager
 - manifest.webmanifest: install metadata
-- service-worker.js: offline app-shell cache (v7)
+- service-worker.js: offline app-shell cache (v8)
 - icons/: app icons
 - .nojekyll: disables Jekyll processing
 
