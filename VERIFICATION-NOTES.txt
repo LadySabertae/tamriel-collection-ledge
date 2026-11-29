@@ -1,0 +1,26 @@
+TAMRIEL COLLECTION LEDGER — COMPLETE STARTER-DATABASE RESEARCH NOTES
+
+The four previously pending collection groups are now populated with named items, item-level locations/acquisition notes, and source links in the one-window Location & Details dialog.
+
+WROTHGAR / HOUSE OF ORSIMER GLORIES: 20 achievement relics, plus two museum quest items (Armlet of Torug and Coldwind’s Skull), plus two separate public-dungeon mementos (Malacath’s Wrathful Flame and Rkindaleft’s Hidden Pressure Vent). The four extras are not part of the 20-relic Master Relic Hunter achievement. Armlet of Torug is a permanent end-of-quest choice: donate it to the museum if you want it displayed. Coldwind’s Skull is the follow-up reward after Hero of Wrothgar. The public-dungeon mementos come from Flames of Forge and Fallen (Old Orsinium) and A Heart of Brass (Rkindaleft).
+Primary source: https://forums.elderscrollsonline.com/en/discussion/230894/wrothgar-relic-hunter-written-guide-to-relics-trophies-for-house-of-orsimer-glories-achievement
+Achievement cross-check: https://eso-hub.com/en/achievements/wrothgar-master-relic-hunter
+
+ANCESTRAL TOMBS HUNTER: 30 named tomb rubbings. Start The Ancestral Tombs with Librarian Bradyn at the Library of Vivec; take each outdoor plaque rubbing and return to Bradyn. Several items have precise written landmark clues. For entries where the guide provides only a map location, the popup says to use the linked numbered map instead of inventing an exact pickup point. One spelling discrepancy exists between sources: ESO achievement lists Verelnim; another guide table spells it Verenim. The app uses the achievement spelling Verelnim.
+Sources: https://eso-hub.com/en/guides/ancestral-tombs-hunter ; https://game-maps.com/ESO/Vvardenfell-Map.asp
+
+XINCHEI-KONU / CHRONIC CHRONOLOGER: 12 named tablets. Start Monument of Change at the Xinchei-Konu Monument with Jekka-Wass Vozei. Tablet acquisition includes world-boss/miregaunt drops, ruins, shoreline, abandoned house, and Wither-Vault locations. Return each tablet to the monument.
+Sources: https://game-maps.com/ESO/Murkmire-Map.asp ; https://xynodegaming.com/ultimate-murkmire-zone-guide/38/ ; https://steamcommunity.com/sharedfiles/filedetails/?id=2593276492
+
+RITHANA-DI-RENADA / MURAL MENDER: 16 named mural fragments plus Singing Crystal. Start The Song of Kingdoms at House of Histories in Riverhold; return fragments there. Singing Crystal is a separate follow-up quest item from The Singing Crystal quest, not one of the 16 fragments. Several pickups have precise sublocations; for others, the popup links the map marker rather than claiming an unsupported exact landmark.
+Sources: https://game-maps.com/ESO/Elsweyr-Mural-Mender-Map.asp ; https://eso-hub.com/en/guides/mural-mender-guide
+
+COUNTS IN THIS BUILD: Wrothgar 24 (20 achievement relics + 2 museum quest extras + 2 public-dungeon mementos); Ancestral Tombs 30; Xinchei-Konu 12; Mural Mender 17 (16 fragments + Singing Crystal).
+
+
+V7 CONSOLIDATION REVIEW
+- Wrothgar has item-specific detail records for all 24 listed entries (20 achievement relics plus four separately identified extras). The four extras are explicitly distinguished from the 20-relic Master Relic Hunter achievement.
+- The 10 collection arrays contain 179 entries in total. This is a starter dataset, not every ESO collectible.
+- Some location descriptions are precise written landmarks; others transparently direct the user to a numbered map because the cited guide does not provide a more exact textual landmark.
+- Character and roster removal now archives the relevant saved progress. The archive list supports restoration, and exports include archived progress.
+- No claim is made that every location has been independently tested in-game. Source-linked research notes and per-item verification labels remain the authority for the scope of each entry.

@@ -1,0 +1,3 @@
+V7 roster and character management
+
+Add roster and add character forms are rendered inside the themed management dialog. Removal requires typing the exact selected name. Removed characters and rosters are archived with their progress instead of being discarded. The manager displays archived entries and provides Restore controls. Export includes active and archived progress. User-created roster and character names are escaped before HTML rendering.

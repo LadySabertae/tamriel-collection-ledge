@@ -1,18 +1,22 @@
-TAMRIEL COLLECTION LEDGER · EXPANDED FOUNDATION
+TAMRIEL COLLECTION LEDGER · CONSOLIDATED DEVELOPMENT BUILD v7
 
-This package is a Progressive Web App intended for GitHub Pages hosting.
+This installable Progressive Web App is designed for GitHub Pages and Android Chrome.
 
 CONTENTS
-- index.html: application interface and current starter collection data
-- manifest.webmanifest: Android install metadata
-- service-worker.js: offline app-shell cache
-- icons/: app icons derived from the supplied background artwork
+- index.html: application, collection dataset, item details, roster manager
+- manifest.webmanifest: install metadata
+- service-worker.js: offline app-shell cache (v7)
+- icons/: app icons
+- .nojekyll: disables Jekyll processing
 
 PUBLISHING
-Upload the CONTENTS of this folder to the root of your public GitHub repository, then enable GitHub Pages from Settings > Pages > Deploy from a branch > main > /(root).
+Upload the contents of this folder to the root of the existing GitHub Pages repository. Do not upload until the owner approves the consolidated build. Preserve the existing repository URL and Pages settings.
 
-IMPORTANT
-The 10 current collections are the existing starter dataset, not a complete ESO database. The item detail dialog is implemented with three screens. Item-specific location and acquisition facts are explicitly marked pending until verified; the app does not invent those facts. Progress is saved in browser storage per roster and character. Export progress before clearing browser data or changing browsers.
+CURRENT DATASET
+The starter ledger contains 10 multi-piece collections and 179 listed entries. It is not a complete database of every ESO collectible. Item-level details include locations, acquisition instructions, source references, and verification notes where available. Some map-based entries intentionally direct users to a linked map when the source does not provide a precise written landmark.
+
+PROGRESS AND BACKUPS
+Progress is stored locally per roster and character in this browser. Removed rosters and characters are archived rather than erased; the roster manager can restore them. Export progress includes active and archived progress. Export a backup before clearing browser data or changing devices.
 
 PWA INSTALLATION
-The app must be served over HTTPS (GitHub Pages provides HTTPS). On Android, open the published HTTPS address in Chrome and choose Install app or Add to Home screen.
+Serve over HTTPS. On Android, open the published GitHub Pages address in Chrome and choose Install app or Add to Home screen. Offline availability begins after the app shell has been cached once.
